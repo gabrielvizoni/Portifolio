@@ -17,7 +17,7 @@ const columns: { title: string; links: FooterLink[] }[] = [
     title: "the barbosa",
     links: [
       { label: "O case", href: "/work/barbosa" },
-      { label: "Post-mortem", href: "/#post-mortem" },
+      { label: "Saiba mais", href: "/#post-mortem" },
       { label: "Engenharia", href: "/#engenharia" },
     ],
   },

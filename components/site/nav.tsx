@@ -14,7 +14,7 @@ const items = [
         href: "/work/barbosa",
         ariaLabel: "Case do Barbosa",
       },
-      { label: "Post-mortem", href: "/#post-mortem", ariaLabel: "Post-mortem" },
+      { label: "Saiba mais", href: "/#post-mortem", ariaLabel: "Saiba mais" },
       { label: "Engenharia", href: "/#engenharia", ariaLabel: "Engenharia" },
     ],
   },

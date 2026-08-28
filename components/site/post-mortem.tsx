@@ -7,7 +7,7 @@ export function PostMortem() {
   return (
     <div className="container-content">
       <Reveal className="flex flex-col gap-4">
-        <p className="eyebrow">post-mortem — the barbosa</p>
+        <p className="eyebrow">saiba mais — the barbosa</p>
         <h2 className="text-h2 max-w-[22ch] text-fg">
           o que foi difícil, sem enfeite.
         </h2>
@@ -17,19 +17,15 @@ export function PostMortem() {
         </p>
       </Reveal>
 
-      <Reveal className="on-paper mt-12 rounded-panel bg-paper p-6 text-ink sm:p-12">
-        <ol className="flex flex-col">
-          {notes.map((note, idx) => (
-            <li
-              key={note.id}
-              className={
-                idx > 0 ? "mt-10 border-t border-ink-line pt-10" : undefined
-              }
-            >
-              <NoteBlock note={note} />
-            </li>
-          ))}
-        </ol>
+      <Reveal
+        as="ol"
+        className="on-paper mt-12 grid gap-px overflow-hidden rounded-panel bg-ink-line sm:grid-cols-3"
+      >
+        {notes.map((note) => (
+          <li key={note.id} className="bg-paper p-6 text-ink sm:p-8">
+            <NoteBlock note={note} />
+          </li>
+        ))}
       </Reveal>
     </div>
   )

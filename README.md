@@ -22,7 +22,7 @@ O portfólio é uma single page com uma página dedicada ao case do Barbosa:
 - Stack de tecnologias
 - Projeto em destaque
 - Case do Barbosa
-- Post-mortem do projeto
+- Saiba mais sobre o projeto
 - Decisões de engenharia
 - Sobre mim
 - Contato

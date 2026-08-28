@@ -31,7 +31,7 @@ export function Hero() {
                 href="/#post-mortem"
                 className={buttonVariants({ variant: "light" })}
               >
-                ver o post-mortem
+                saiba mais
               </Link>
               <a
                 href={barbosa.repo ?? site.links.github}

@@ -73,6 +73,7 @@ export default function RootLayout({
       lang="pt-BR"
       data-scroll-behavior="smooth"
       className={`${sans.variable} ${mono.variable}`}
+      suppressHydrationWarning
     >
       <body>
         <script
