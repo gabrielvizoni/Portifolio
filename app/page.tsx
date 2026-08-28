@@ -1,19 +1,47 @@
-import { Button } from "@/components/ui/button"
+import { About } from "@/components/site/about"
+import { Cta } from "@/components/site/cta"
+import { Engineering } from "@/components/site/engineering"
+import { ExpandBand } from "@/components/site/expand-band"
+import { Footer } from "@/components/site/footer"
+import { Hero } from "@/components/site/hero"
+import { Nav } from "@/components/site/nav"
+import { PostMortem } from "@/components/site/post-mortem"
+import { StackLoop } from "@/components/site/stack-loop"
+import { StatusStrip } from "@/components/site/status-strip"
+import { Work } from "@/components/site/work"
 
 export default function Page() {
   return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <h1 className="font-medium">Project ready!</h1>
-          <p>You may now add components and start building.</p>
-          <p>We&apos;ve already added the button component for you.</p>
-          <Button className="mt-2">Button</Button>
-        </div>
-        <div className="font-mono text-xs text-muted-foreground">
-          (Press <kbd>d</kbd> to toggle dark mode)
-        </div>
-      </div>
-    </div>
+    <>
+      <Nav />
+      <main>
+        <Hero />
+        <StackLoop />
+        <StatusStrip />
+
+        <section id="trabalho" className="scroll-mt-24 py-16 sm:py-section">
+          <Work />
+        </section>
+
+        <ExpandBand />
+
+        <section id="post-mortem" className="scroll-mt-24 py-16 sm:py-section">
+          <PostMortem />
+        </section>
+
+        <section id="engenharia" className="scroll-mt-24 py-16 sm:py-section">
+          <Engineering />
+        </section>
+
+        <section id="sobre" className="scroll-mt-24 py-16 sm:py-section">
+          <About />
+        </section>
+
+        <section id="contato" className="scroll-mt-24 py-16 sm:py-section">
+          <Cta />
+        </section>
+      </main>
+      <Footer />
+    </>
   )
 }

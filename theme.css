@@ -1,0 +1,66 @@
+/* VIZONI — sistema de design · fonte da verdade
+ *
+ * Canvas #101010 em toda seção, sempre. Geist 400 em tudo — autoridade vem de
+ * tamanho e tracking negativo, nunca de peso. Laranja e verde são voz de dado:
+ * status, ponto de estado, gutter de diff. Nunca fill de botão, nunca decoração.
+ * Zero sombra, zero glow, zero blur. Profundidade = contraste + respiro.
+ *
+ * Este bloco @theme é copiado sem alteração para app/globals.css.
+ */
+
+@theme {
+  /* ---------------------------------------------------------------- Cor --- */
+  --color-canvas: #101010; /* fundo de toda seção, sempre */
+  --color-fg: #eeeeee; /* texto primário */
+  --color-fg-2: #8a8380; /* texto secundário — apenas >= 14px */
+  --color-fg-3: #b8b3b0; /* texto terciário / qualquer texto < 14px */
+  --color-surface: #1d1a18; /* superfície elevada escura */
+  --color-line: #3d3a39; /* hairline */
+  --color-live: #ee6018; /* dado — status vivo / tendência negativa */
+  --color-good: #a0ca92; /* dado — métrica positiva */
+  --color-btn: #fafafa; /* botão claro (nav → GitHub) */
+
+  /* card claro #eeeeee sobre o canvas — sub-tema escuro-sobre-claro */
+  --color-paper: #eeeeee;
+  --color-ink: #101010; /* texto no card claro */
+  --color-ink-2: #5c5653; /* secundário no card claro (AA sobre #eeeeee) */
+  --color-ink-line: #c9c4c1; /* hairline no card claro */
+  --color-ink-well: #e4e1de; /* faixa de código dentro do card claro */
+
+  /* --------------------------------------------------------- Tipografia --- */
+  --font-sans:
+    var(--font-sans-var), ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, sans-serif;
+  --font-mono:
+    var(--font-mono-var), ui-monospace, "SF Mono", SFMono-Regular, Menlo,
+    Consolas, monospace;
+
+  /* corpo e vozes menores — cabeçalhos fluidos ficam em globals.css */
+  --text-body: 1rem;
+  --text-body--line-height: 1.6;
+  --text-body--letter-spacing: -0.01em;
+
+  --text-meta: 0.875rem;
+  --text-meta--line-height: 1.5;
+  --text-meta--letter-spacing: -0.01em;
+
+  --text-mono: 0.75rem;
+  --text-mono--line-height: 1;
+  --text-mono--letter-spacing: 0.075em;
+
+  --text-code: 0.8125rem;
+  --text-code--line-height: 1.7;
+  --text-code--letter-spacing: 0;
+
+  /* -------------------------------------------------------------- Forma --- */
+  --radius-btn: 3px; /* botões, nav, chips */
+  --radius-card: 10px; /* cards */
+  --radius-panel: 20px; /* painel do hero, card do post-mortem, card do CTA */
+
+  /* -------------------------------------------------------------- Ritmo --- */
+  --spacing-section: 6rem; /* 96px de respiro entre seções */
+
+  /* ---------------------------------------------------------- Movimento --- */
+  --ease-precise: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-precise: 180ms;
+}
