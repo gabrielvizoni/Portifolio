@@ -9,7 +9,7 @@ export function PostMortem() {
       <Reveal className="flex flex-col gap-4">
         <p className="eyebrow">saiba mais — the barbosa</p>
         <h2 className="text-h2 max-w-[22ch] text-fg">
-          o que foi difícil, sem enfeite.
+          meu problema real.
         </h2>
         <p className="max-w-[60ch] text-body text-fg-2">
           três pontos do projeto que me deram trabalho — dois que resolvi e um

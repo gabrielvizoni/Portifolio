@@ -13,7 +13,7 @@ export function ExpandBand() {
 
   return (
     <ScrollExpand
-      title="o que foi difícil, sem enfeite."
+      title="meu problema real."
       scrollHint="role"
       useWindowScroll
       startWidth={46}
