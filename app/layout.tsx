@@ -74,6 +74,12 @@ export default function RootLayout({
       data-scroll-behavior="smooth"
       className={`${sans.variable} ${mono.variable}`}
     >
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+      <link
+        href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet"
+      />
       <body>
         <script
           // marca que há JS antes da primeira pintura, para o reveal-on-scroll
